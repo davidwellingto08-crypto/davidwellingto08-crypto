@@ -34,20 +34,23 @@ Tenho conhecimentos em HTML, CSS e JavaScript e sigo aprofundando meus estudos e
 
 ---
 
+---
+
 ## 📊 Estatísticas
 
 <p align="center">
   <img
     height="180"
-    src="https://github-readme-stats.vercel.app/api?username=davidwellingto08-crypto&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+    src="https://github-readme-stats.vercel.app/api?username=davidwellingto08-crypto&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="Estatísticas do GitHub"
   />
+
   <img
     height="180"
-    src="https://streak-stats.demolab.com?user=davidwellingto08-crypto&theme=tokyonight"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidwellingto08-crypto&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Linguagens mais utilizadas"
   />
 </p>
-
----
 
 ## 🚀 Projetos em Destaque
 
