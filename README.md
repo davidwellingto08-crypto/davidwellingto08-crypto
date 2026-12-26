@@ -50,7 +50,7 @@ O projeto trabalha consumo de API REST, requisições assíncronas e manipulaç�
 
 Projeto de academia com interface responsiva e experiência de assistente baseada em inteligência artificial.
 
-🔗 [Ver projeto no portfólio](https://davidwellingto08-crypto.github.io/portfolio-David/)
+🔗 [Ver projeto no GitHub](https://github.com/davidwellingto08-crypto/Academia-IA-Fitness)
 
 ### 💻 Karla Silveira Estúdio
 
