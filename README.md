@@ -30,7 +30,7 @@ Atualmente, busco minha primeira oportunidade profissional na área de tecnologi
 
 Landing page responsiva inspirada na identidade visual da Coca-Cola, desenvolvida com HTML, CSS e JavaScript.
 
-🔗 [Ver projeto no GitHub](https://github.com/davidwellingto08-crypto/coca-cola-landing-page)
+🔗 [Ver projeto no GitHub](https://github.com/davidwellingto08-crypto/projeto-coca-cola)
 
 ### 🧮 Calculadora
 
