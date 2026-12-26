@@ -1,4 +1,4 @@
-# 👨🏻‍💻 David Wellington
+# 👨🏻‍💻 David Oliveira
 
 **Desenvolvedor Front-end Júnior | Em formação Full Stack**
 
