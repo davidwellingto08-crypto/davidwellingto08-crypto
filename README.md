@@ -54,13 +54,13 @@ Projeto de academia com interface responsiva e experiência de assistente basead
 
 💻 Karla Silveira Estúdio
 
-Projeto real de desenvolvimento web, desenvolvido para uma cliente do segmento de estética.
+Projeto real de desenvolvimento web para uma cliente do segmento de estética.
 
 Site institucional e sistema administrativo desenvolvidos com PHP, MySQL, HTML, CSS e JavaScript.
 
-O projeto reúne apresentação de serviços, gerenciamento de clientes, agendamentos e procedimentos, integração com WhatsApp e assistente virtual com simulação de atendimento automatizado.
+Sistema com gerenciamento de clientes, agendamentos e serviços, integração com WhatsApp e assistente virtual para simulação de atendimento.
 
-Projeto publicado e entregue à cliente, proporcionando experiência prática no desenvolvimento de soluções web para necessidades reais de negócio.
+Projeto desenvolvido, publicado e entregue à cliente.
 
 🎓 Certificações
 
