@@ -56,7 +56,7 @@ Projeto de academia com interface responsiva e experiência de assistente basead
 
 Projeto real de desenvolvimento web para um estúdio de estética.
 
-Site institucional e sistema administrativo desenvolvidos com PHP e MySQL, com apresentação de serviços, gerenciamento de clientes, agendamentos e procedimentos.
+Site institucional e sistema administrativo desenvolvidos com PHP e MySQL, incluindo apresentação de serviços, gerenciamento de clientes, agendamentos e procedimentos.
 
 Integração com WhatsApp para facilitar o contato com clientes e assistente virtual com simulação de atendimento automatizado.
 
